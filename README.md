@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://lexiograph-design-fullservice.hubstry.dev/">
+  <a href="https://lexiograph.tech/">
     <img src="assets/capa-lexiograph.png" alt="Capa Lexiograph: glifo caligráfico, nome LEXIOGRAPH e a tagline Design - Full Service, espaço infinito de possível" width="100%" />
   </a>
 </p>
@@ -9,8 +9,8 @@
 <p align="center"><strong>Design - Full Service | espaço infinito de possível</strong></p>
 
 <p align="center">
-  <a href="https://lexiograph-design-fullservice.hubstry.dev/"><img alt="Site" src="https://img.shields.io/badge/site-lexiograph--design--fullservice.hubstry.dev-00ccff"></a>
-  <a href="https://lexiograph-design-fullservice.hubstry.dev/servicos.html"><img alt="Serviços" src="https://img.shields.io/badge/15%20campos-75%20servi%C3%A7os-7FD1CC"></a>
+  <a href="https://lexiograph.tech/"><img alt="Site" src="https://img.shields.io/badge/site-lexiograph.tech-00ccff"></a>
+  <a href="https://lexiograph.tech/servicos.html"><img alt="Serviços" src="https://img.shields.io/badge/15%20campos-75%20servi%C3%A7os-7FD1CC"></a>
   <a href="https://github.com/guilherme-machado-ceo/lexiograph-gramatica-semiotica/actions"><img alt="Deploy" src="https://img.shields.io/badge/Actions-Deploy%20Pages-9b5cf6?logo=githubactions&logoColor=white"></a>
   <a href="LICENSE"><img alt="Licença" src="https://img.shields.io/badge/Licen%C3%A7a-Apache%202.0-1F5F5C"></a>
 </p>
@@ -27,7 +27,7 @@ A tagline sintetiza essa proposta. "Espaço infinito de possível" afirma que ca
 
 ## Oferta: 15 campos e 75 serviços
 
-A oferta organiza-se em 15 campos de atuação, cada um com 5 serviços. Os serviços podem ser contratados isoladamente ou combinados em projetos completos. A descrição de cada serviço e de suas entregas está na [página de serviços](https://lexiograph-design-fullservice.hubstry.dev/servicos.html).
+A oferta organiza-se em 15 campos de atuação, cada um com 5 serviços. Os serviços podem ser contratados isoladamente ou combinados em projetos completos. A descrição de cada serviço e de suas entregas está na [página de serviços](https://lexiograph.tech/servicos.html).
 
 | # | Campo | Serviços |
 |---|---|---|
@@ -117,11 +117,11 @@ Para gerar a versão de produção na pasta `dist/`:
 npm run build
 ```
 
-A publicação é automática. Cada alteração na branch `main` dispara um fluxo do GitHub Actions, serviço de automação do GitHub, que gera o build. Em seguida, o resultado é publicado no GitHub Pages, serviço de hospedagem de sites estáticos do GitHub. O site é servido no domínio próprio [lexiograph-design-fullservice.hubstry.dev](https://lexiograph-design-fullservice.hubstry.dev/). O DNS (Domain Name System, sistema de nomes de domínio) desse endereço é administrado na Cloudflare, plataforma de rede e segurança para sites.
+A publicação é automática. Cada alteração na branch `main` dispara um fluxo do GitHub Actions, serviço de automação do GitHub, que gera o build. Em seguida, o resultado é publicado no GitHub Pages, serviço de hospedagem de sites estáticos do GitHub. O site é servido no domínio próprio [lexiograph.tech](https://lexiograph.tech/). O DNS (Domain Name System, sistema de nomes de domínio) desse endereço é administrado na .TECH Domains, empresa onde o domínio foi registrado.
 
 ## Contato
 
-Propostas e conversas sobre projetos: [globaldeeptechecosystem@hubstry.dev](mailto:globaldeeptechecosystem@hubstry.dev?subject=Proposta%20Lexiograph%20Design%20Full%20Service)
+Propostas e conversas sobre projetos: [digitaldesign@lexiograph.tech](mailto:digitaldesign@lexiograph.tech?subject=Proposta%20Lexiograph%20Design%20Full%20Service)
 
 ## Licença
 
