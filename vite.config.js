@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite'
 import { resolve } from 'path'
 
-// Domínio próprio: lexiograph-design-fullservice.hubstry.dev (servido na raiz)
+// Domínio próprio: lexiograph.tech (servido na raiz)
 export default defineConfig({
   base: '/',
   build: {
